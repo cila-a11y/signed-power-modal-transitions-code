@@ -1,0 +1,55 @@
+{
+  "all_outer_points_in_exact_set": true,
+  "all_parameter_points_in_exact_set": true,
+  "continuous_outer_set_definition": "q(v)=diag(v) K v; q(v) >= 0 and (y-q(v))' information (y-q(v)) <= chi-square cutoff",
+  "continuous_parameter_set_definition": "h >= 0 and (y-h)' information (y-h) <= chi-square cutoff",
+  "data_rows_rechecked": 202,
+  "dimension": 3,
+  "drawing_points_define_inference": false,
+  "max_complementarity_residual": 7.917666522416766e-12,
+  "outer_drawing_points": 32768,
+  "parameter_drawing_points": 4096,
+  "representatives": {
+    "1": {
+      "active_mask": 1,
+      "distance_squared": 5.706125609262186,
+      "h": [
+        2.6027407856328484,
+        0.0,
+        0.0
+      ],
+      "mode_count": 2
+    },
+    "3": {
+      "active_mask": 3,
+      "distance_squared": 6.709690443363042,
+      "h": [
+        2.6027407856328484,
+        0.1631713523569957,
+        0.0
+      ],
+      "mode_count": 4
+    },
+    "5": {
+      "active_mask": 5,
+      "distance_squared": 6.599325036760465,
+      "h": [
+        2.6027407856328484,
+        0.0,
+        0.23059099482120743
+      ],
+      "mode_count": 4
+    },
+    "7": {
+      "active_mask": 7,
+      "distance_squared": 6.707335995574207,
+      "h": [
+        2.6027407856328484,
+        0.10517938250912606,
+        0.10517938250912606
+      ],
+      "mode_count": 8
+    }
+  },
+  "status": "passed"
+}

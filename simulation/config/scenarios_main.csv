@@ -1,0 +1,143 @@
+scenario_index,scenario_id,base_index,base_id,structure_id,d,n,study,direction,radius,h1,h2,h3,reps,geometry_reps,pair_id,pair_role,description
+1,G1_n100_null,1,G1_n100,G1,1,100,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+2,G1_n250_null,2,G1_n250,G1,1,250,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+3,G1_n500_null,3,G1_n500,G1,1,500,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+4,G1_n1000_null,4,G1_n1000,G1,1,1000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+5,G1_n2000_null,5,G1_n2000,G1,1,2000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+6,G2_n100_null,7,G2_n100,G2,2,100,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+7,G2_n250_null,8,G2_n250,G2,2,250,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+8,G2_n500_null,9,G2_n500,G2,2,500,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+9,G2_n1000_null,10,G2_n1000,G2,2,1000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+10,G2_n2000_null,11,G2_n2000,G2,2,2000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+11,G3_n100_null,13,G3_n100,G3,2,100,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+12,G3_n250_null,14,G3_n250,G3,2,250,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+13,G3_n500_null,15,G3_n500,G3,2,500,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+14,G3_n1000_null,16,G3_n1000,G3,2,1000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+15,G3_n2000_null,17,G3_n2000,G3,2,2000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+16,G4_n100_null,19,G4_n100,G4,3,100,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+17,G4_n250_null,20,G4_n250,G4,3,250,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+18,G4_n500_null,21,G4_n500,G4,3,500,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+19,G4_n1000_null,22,G4_n1000,G4,3,1000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+20,G4_n2000_null,23,G4_n2000,G4,3,2000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+21,G5_n100_null,25,G5_n100,G5,3,100,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+22,G5_n250_null,26,G5_n250,G5,3,250,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+23,G5_n500_null,27,G5_n500,G5,3,500,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+24,G5_n1000_null,28,G5_n1000,G5,3,1000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+25,G5_n2000_null,29,G5_n2000,G5,3,2000,level,,,0,0,0,30000,0,,,"Global Gaussian null; levels 0.01, 0.05, 0.10"
+26,G1_n250_sparse_r1,2,G1_n250,G1,1,250,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+27,G1_n250_sparse_r2,2,G1_n250,G1,1,250,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+28,G1_n250_sparse_r3,2,G1_n250,G1,1,250,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+29,G1_n1000_sparse_r1,4,G1_n1000,G1,1,1000,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+30,G1_n1000_sparse_r2,4,G1_n1000,G1,1,1000,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+31,G1_n1000_sparse_r3,4,G1_n1000,G1,1,1000,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+32,G1_n4000_sparse_r1,6,G1_n4000,G1,1,4000,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+33,G1_n4000_sparse_r2,6,G1_n4000,G1,1,4000,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+34,G1_n4000_sparse_r3,6,G1_n4000,G1,1,4000,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+35,G2_n250_sparse_r1,8,G2_n250,G2,2,250,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+36,G2_n250_sparse_r2,8,G2_n250,G2,2,250,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+37,G2_n250_sparse_r3,8,G2_n250,G2,2,250,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+38,G2_n250_dense_r1,8,G2_n250,G2,2,250,local_power,dense,1.0,0.58372807544176,0.58372807544176,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+39,G2_n250_dense_r2,8,G2_n250,G2,2,250,local_power,dense,2.0,1.16745615088352,1.16745615088352,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+40,G2_n250_dense_r3,8,G2_n250,G2,2,250,local_power,dense,3.0,1.75118422632528,1.75118422632528,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+41,G2_n1000_sparse_r1,10,G2_n1000,G2,2,1000,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+42,G2_n1000_sparse_r2,10,G2_n1000,G2,2,1000,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+43,G2_n1000_sparse_r3,10,G2_n1000,G2,2,1000,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+44,G2_n1000_dense_r1,10,G2_n1000,G2,2,1000,local_power,dense,1.0,0.58372807544176,0.58372807544176,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+45,G2_n1000_dense_r2,10,G2_n1000,G2,2,1000,local_power,dense,2.0,1.16745615088352,1.16745615088352,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+46,G2_n1000_dense_r3,10,G2_n1000,G2,2,1000,local_power,dense,3.0,1.75118422632528,1.75118422632528,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+47,G2_n4000_sparse_r1,12,G2_n4000,G2,2,4000,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+48,G2_n4000_sparse_r2,12,G2_n4000,G2,2,4000,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+49,G2_n4000_sparse_r3,12,G2_n4000,G2,2,4000,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+50,G2_n4000_dense_r1,12,G2_n4000,G2,2,4000,local_power,dense,1.0,0.58372807544176,0.58372807544176,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+51,G2_n4000_dense_r2,12,G2_n4000,G2,2,4000,local_power,dense,2.0,1.16745615088352,1.16745615088352,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+52,G2_n4000_dense_r3,12,G2_n4000,G2,2,4000,local_power,dense,3.0,1.75118422632528,1.75118422632528,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+53,G3_n250_sparse_r1,14,G3_n250,G3,2,250,local_power,sparse,1.0,0.790851784778379,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+54,G3_n250_sparse_r2,14,G3_n250,G3,2,250,local_power,sparse,2.0,1.58170356955676,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+55,G3_n250_sparse_r3,14,G3_n250,G3,2,250,local_power,sparse,3.0,2.37255535433514,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+56,G3_n250_dense_r1,14,G3_n250,G3,2,250,local_power,dense,1.0,0.565727429467963,0.565727429467963,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+57,G3_n250_dense_r2,14,G3_n250,G3,2,250,local_power,dense,2.0,1.13145485893593,1.13145485893593,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+58,G3_n250_dense_r3,14,G3_n250,G3,2,250,local_power,dense,3.0,1.69718228840389,1.69718228840389,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+59,G3_n1000_sparse_r1,16,G3_n1000,G3,2,1000,local_power,sparse,1.0,0.790851784778379,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+60,G3_n1000_sparse_r2,16,G3_n1000,G3,2,1000,local_power,sparse,2.0,1.58170356955676,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+61,G3_n1000_sparse_r3,16,G3_n1000,G3,2,1000,local_power,sparse,3.0,2.37255535433514,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+62,G3_n1000_dense_r1,16,G3_n1000,G3,2,1000,local_power,dense,1.0,0.565727429467963,0.565727429467963,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+63,G3_n1000_dense_r2,16,G3_n1000,G3,2,1000,local_power,dense,2.0,1.13145485893593,1.13145485893593,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+64,G3_n1000_dense_r3,16,G3_n1000,G3,2,1000,local_power,dense,3.0,1.69718228840389,1.69718228840389,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+65,G3_n4000_sparse_r1,18,G3_n4000,G3,2,4000,local_power,sparse,1.0,0.790851784778379,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+66,G3_n4000_sparse_r2,18,G3_n4000,G3,2,4000,local_power,sparse,2.0,1.58170356955676,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+67,G3_n4000_sparse_r3,18,G3_n4000,G3,2,4000,local_power,sparse,3.0,2.37255535433514,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+68,G3_n4000_dense_r1,18,G3_n4000,G3,2,4000,local_power,dense,1.0,0.565727429467963,0.565727429467963,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+69,G3_n4000_dense_r2,18,G3_n4000,G3,2,4000,local_power,dense,2.0,1.13145485893593,1.13145485893593,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+70,G3_n4000_dense_r3,18,G3_n4000,G3,2,4000,local_power,dense,3.0,1.69718228840389,1.69718228840389,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+71,G4_n250_sparse_r1,20,G4_n250,G4,3,250,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+72,G4_n250_sparse_r2,20,G4_n250,G4,3,250,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+73,G4_n250_sparse_r3,20,G4_n250,G4,3,250,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+74,G4_n250_dense_r1,20,G4_n250,G4,3,250,local_power,dense,1.0,0.476611977789719,0.476611977789719,0.476611977789719,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+75,G4_n250_dense_r2,20,G4_n250,G4,3,250,local_power,dense,2.0,0.953223955579438,0.953223955579438,0.953223955579438,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+76,G4_n250_dense_r3,20,G4_n250,G4,3,250,local_power,dense,3.0,1.42983593336916,1.42983593336916,1.42983593336916,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+77,G4_n1000_sparse_r1,22,G4_n1000,G4,3,1000,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+78,G4_n1000_sparse_r2,22,G4_n1000,G4,3,1000,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+79,G4_n1000_sparse_r3,22,G4_n1000,G4,3,1000,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+80,G4_n1000_dense_r1,22,G4_n1000,G4,3,1000,local_power,dense,1.0,0.476611977789719,0.476611977789719,0.476611977789719,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+81,G4_n1000_dense_r2,22,G4_n1000,G4,3,1000,local_power,dense,2.0,0.953223955579438,0.953223955579438,0.953223955579438,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+82,G4_n1000_dense_r3,22,G4_n1000,G4,3,1000,local_power,dense,3.0,1.42983593336916,1.42983593336916,1.42983593336916,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+83,G4_n4000_sparse_r1,24,G4_n4000,G4,3,4000,local_power,sparse,1.0,0.825516161027683,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+84,G4_n4000_sparse_r2,24,G4_n4000,G4,3,4000,local_power,sparse,2.0,1.65103232205537,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+85,G4_n4000_sparse_r3,24,G4_n4000,G4,3,4000,local_power,sparse,3.0,2.47654848308305,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+86,G4_n4000_dense_r1,24,G4_n4000,G4,3,4000,local_power,dense,1.0,0.476611977789719,0.476611977789719,0.476611977789719,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+87,G4_n4000_dense_r2,24,G4_n4000,G4,3,4000,local_power,dense,2.0,0.953223955579438,0.953223955579438,0.953223955579438,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+88,G4_n4000_dense_r3,24,G4_n4000,G4,3,4000,local_power,dense,3.0,1.42983593336916,1.42983593336916,1.42983593336916,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+89,G5_n250_sparse_r1,26,G5_n250,G5,3,250,local_power,sparse,1.0,0.771182524520532,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+90,G5_n250_sparse_r2,26,G5_n250,G5,3,250,local_power,sparse,2.0,1.54236504904106,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+91,G5_n250_sparse_r3,26,G5_n250,G5,3,250,local_power,sparse,3.0,2.3135475735616,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+92,G5_n250_partial_r1,26,G5_n250,G5,3,250,local_power,partial,1.0,0.548427201473614,0.548427201473614,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+93,G5_n250_partial_r2,26,G5_n250,G5,3,250,local_power,partial,2.0,1.09685440294723,1.09685440294723,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+94,G5_n250_partial_r3,26,G5_n250,G5,3,250,local_power,partial,3.0,1.64528160442084,1.64528160442084,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+95,G5_n250_dense_r1,26,G5_n250,G5,3,250,local_power,dense,1.0,0.451875917629071,0.451875917629071,0.451875917629071,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+96,G5_n250_dense_r2,26,G5_n250,G5,3,250,local_power,dense,2.0,0.903751835258143,0.903751835258143,0.903751835258143,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+97,G5_n250_dense_r3,26,G5_n250,G5,3,250,local_power,dense,3.0,1.35562775288721,1.35562775288721,1.35562775288721,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+98,G5_n1000_sparse_r1,28,G5_n1000,G5,3,1000,local_power,sparse,1.0,0.771182524520532,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+99,G5_n1000_sparse_r2,28,G5_n1000,G5,3,1000,local_power,sparse,2.0,1.54236504904106,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+100,G5_n1000_sparse_r3,28,G5_n1000,G5,3,1000,local_power,sparse,3.0,2.3135475735616,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+101,G5_n1000_partial_r1,28,G5_n1000,G5,3,1000,local_power,partial,1.0,0.548427201473614,0.548427201473614,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+102,G5_n1000_partial_r2,28,G5_n1000,G5,3,1000,local_power,partial,2.0,1.09685440294723,1.09685440294723,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+103,G5_n1000_partial_r3,28,G5_n1000,G5,3,1000,local_power,partial,3.0,1.64528160442084,1.64528160442084,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+104,G5_n1000_dense_r1,28,G5_n1000,G5,3,1000,local_power,dense,1.0,0.451875917629071,0.451875917629071,0.451875917629071,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+105,G5_n1000_dense_r2,28,G5_n1000,G5,3,1000,local_power,dense,2.0,0.903751835258143,0.903751835258143,0.903751835258143,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+106,G5_n1000_dense_r3,28,G5_n1000,G5,3,1000,local_power,dense,3.0,1.35562775288721,1.35562775288721,1.35562775288721,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+107,G5_n4000_sparse_r1,30,G5_n4000,G5,3,4000,local_power,sparse,1.0,0.771182524520532,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+108,G5_n4000_sparse_r2,30,G5_n4000,G5,3,4000,local_power,sparse,2.0,1.54236504904106,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+109,G5_n4000_sparse_r3,30,G5_n4000,G5,3,4000,local_power,sparse,3.0,2.3135475735616,0,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+110,G5_n4000_partial_r1,30,G5_n4000,G5,3,4000,local_power,partial,1.0,0.548427201473614,0.548427201473614,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+111,G5_n4000_partial_r2,30,G5_n4000,G5,3,4000,local_power,partial,2.0,1.09685440294723,1.09685440294723,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+112,G5_n4000_partial_r3,30,G5_n4000,G5,3,4000,local_power,partial,3.0,1.64528160442084,1.64528160442084,0,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+113,G5_n4000_dense_r1,30,G5_n4000,G5,3,4000,local_power,dense,1.0,0.451875917629071,0.451875917629071,0.451875917629071,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+114,G5_n4000_dense_r2,30,G5_n4000,G5,3,4000,local_power,dense,2.0,0.903751835258143,0.903751835258143,0.903751835258143,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+115,G5_n4000_dense_r3,30,G5_n4000,G5,3,4000,local_power,dense,3.0,1.35562775288721,1.35562775288721,1.35562775288721,10000,0,,,"Local delta=h/sqrt(n), normalized by h'Ih=r^2"
+116,G2_n250_F0,8,G2_n250,G2,2,250,face,,,1,0,0,10000,5000,G2_n250_facepair,F0,Exact partial face
+117,G2_n250_FV,8,G2_n250,G2,2,250,face,,,1,0.251486685936587,0,10000,5000,G2_n250_facepair,FV,Interior path statistically merging with the face
+118,G2_n250_FI,8,G2_n250,G2,2,250,face,,,1,1,0,10000,5000,G2_n250_facepair,FI,Stable interior comparator
+119,G2_n1000_F0,10,G2_n1000,G2,2,1000,face,,,1,0,0,10000,5000,G2_n1000_facepair,F0,Exact partial face
+120,G2_n1000_FV,10,G2_n1000,G2,2,1000,face,,,1,0.177827941003892,0,10000,5000,G2_n1000_facepair,FV,Interior path statistically merging with the face
+121,G2_n1000_FI,10,G2_n1000,G2,2,1000,face,,,1,1,0,10000,5000,G2_n1000_facepair,FI,Stable interior comparator
+122,G2_n4000_F0,12,G2_n4000,G2,2,4000,face,,,1,0,0,10000,5000,G2_n4000_facepair,F0,Exact partial face
+123,G2_n4000_FV,12,G2_n4000,G2,2,4000,face,,,1,0.125743342968294,0,10000,5000,G2_n4000_facepair,FV,Interior path statistically merging with the face
+124,G2_n4000_FI,12,G2_n4000,G2,2,4000,face,,,1,1,0,10000,5000,G2_n4000_facepair,FI,Stable interior comparator
+125,G3_n250_F0,14,G3_n250,G3,2,250,face,,,1,0,0,10000,5000,G3_n250_facepair,F0,Exact partial face
+126,G3_n250_FV,14,G3_n250,G3,2,250,face,,,1,0.251486685936587,0,10000,5000,G3_n250_facepair,FV,Interior path statistically merging with the face
+127,G3_n250_FI,14,G3_n250,G3,2,250,face,,,1,1,0,10000,5000,G3_n250_facepair,FI,Stable interior comparator
+128,G3_n1000_F0,16,G3_n1000,G3,2,1000,face,,,1,0,0,10000,5000,G3_n1000_facepair,F0,Exact partial face
+129,G3_n1000_FV,16,G3_n1000,G3,2,1000,face,,,1,0.177827941003892,0,10000,5000,G3_n1000_facepair,FV,Interior path statistically merging with the face
+130,G3_n1000_FI,16,G3_n1000,G3,2,1000,face,,,1,1,0,10000,5000,G3_n1000_facepair,FI,Stable interior comparator
+131,G3_n4000_F0,18,G3_n4000,G3,2,4000,face,,,1,0,0,10000,5000,G3_n4000_facepair,F0,Exact partial face
+132,G3_n4000_FV,18,G3_n4000,G3,2,4000,face,,,1,0.125743342968294,0,10000,5000,G3_n4000_facepair,FV,Interior path statistically merging with the face
+133,G3_n4000_FI,18,G3_n4000,G3,2,4000,face,,,1,1,0,10000,5000,G3_n4000_facepair,FI,Stable interior comparator
+134,G5_n250_F0_3d,26,G5_n250,G5,3,250,face,,,1,0,0,10000,5000,G5_n250_pathpair,F0,Exact 3D partial face with two modes and eight envelope points
+135,G5_n250_PATH_14_12,26,G5_n250,G5,3,250,face_sensitivity,,,1,0.251486685936587,0.0632455532033676,5000,5000,G5_n250_pathpair,PATH_14_12,Interior approach with rates n^-1/4 and n^-1/2
+136,G5_n250_PATH_12_14,26,G5_n250,G5,3,250,face_sensitivity,,,1,0.0632455532033676,0.251486685936587,5000,5000,G5_n250_pathpair,PATH_12_14,Interior approach with the two rates exchanged
+137,G5_n1000_F0_3d,28,G5_n1000,G5,3,1000,face,,,1,0,0,10000,5000,G5_n1000_pathpair,F0,Exact 3D partial face with two modes and eight envelope points
+138,G5_n1000_PATH_14_12,28,G5_n1000,G5,3,1000,face_sensitivity,,,1,0.177827941003892,0.0316227766016838,5000,5000,G5_n1000_pathpair,PATH_14_12,Interior approach with rates n^-1/4 and n^-1/2
+139,G5_n1000_PATH_12_14,28,G5_n1000,G5,3,1000,face_sensitivity,,,1,0.0316227766016838,0.177827941003892,5000,5000,G5_n1000_pathpair,PATH_12_14,Interior approach with the two rates exchanged
+140,G5_n4000_F0_3d,30,G5_n4000,G5,3,4000,face,,,1,0,0,10000,5000,G5_n4000_pathpair,F0,Exact 3D partial face with two modes and eight envelope points
+141,G5_n4000_PATH_14_12,30,G5_n4000,G5,3,4000,face_sensitivity,,,1,0.125743342968294,0.0158113883008419,5000,5000,G5_n4000_pathpair,PATH_14_12,Interior approach with rates n^-1/4 and n^-1/2
+142,G5_n4000_PATH_12_14,30,G5_n4000,G5,3,4000,face_sensitivity,,,1,0.0158113883008419,0.125743342968294,5000,5000,G5_n4000_pathpair,PATH_12_14,Interior approach with the two rates exchanged

@@ -1,0 +1,28 @@
+{
+  "aggregate_worker_cpu_seconds": 7099.319689707452,
+  "code_hashes": [
+    "cb5f1e6dc901e800d960f5a932a1c25e60b778d176a3b943b9be02ba067dd015"
+  ],
+  "corrupt_chunks": [],
+  "duplicate_scenario_rep_keys": 0,
+  "expected_code_hash": "cb5f1e6dc901e800d960f5a932a1c25e60b778d176a3b943b9be02ba067dd015",
+  "failed_rows": 0,
+  "loaded_chunks": 1540,
+  "log_safeguards": 0,
+  "manifest_chunks": 1540,
+  "manifest_stage": "full",
+  "master_seeds": [
+    20260808
+  ],
+  "max_complementarity_residual": 1.3633538742396922e-12,
+  "missing_or_retry_chunks": 0,
+  "numpy_versions": [
+    "2.5.2"
+  ],
+  "pair_comparison_count": 18,
+  "scenario_count": 142,
+  "scipy_versions": [
+    "1.18.0"
+  ],
+  "status": "passed"
+}

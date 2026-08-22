@@ -1,0 +1,60 @@
+{
+  "active_mask_counts": {
+    "0": 71056,
+    "1": 110115,
+    "2": 87979,
+    "3": 135278,
+    "4": 109107,
+    "5": 159214,
+    "6": 132576,
+    "7": 194675
+  },
+  "chunks_loaded": 128,
+  "code_hashes": [
+    "99ab2b55300d4095181e72802755486834721e4483a06828bde6b20d1c19b7b6"
+  ],
+  "corrupt_chunks": [],
+  "duplicate_replications": 0,
+  "expected_code_hash": "99ab2b55300d4095181e72802755486834721e4483a06828bde6b20d1c19b7b6",
+  "expected_primary_hash": "e7b8505c08f05d600cd1a4bf78256d4db5b2e37f99f5635fe4feae0cea89cc9a",
+  "failed_replications": 0,
+  "feasible_rejection_probability_05": 0.048233,
+  "invalid_active_masks": 0,
+  "log_safeguards": 0,
+  "master_seeds": [
+    20260820
+  ],
+  "minimum_attainable_corrected_p_value": 9.99999000001e-07,
+  "minimum_sample_correlation_eigenvalue": 0.03575387357391251,
+  "missing_replications": 0,
+  "monte_carlo_standard_error": 0.0002142582033692059,
+  "nonfinite_successful_values": 0,
+  "numpy_versions": [
+    "2.5.2"
+  ],
+  "observed_statistic": 21.66911593204441,
+  "observed_statistic_exceedances": 4,
+  "out_of_range_successful_values": 0,
+  "parametric_null_p_value": 4.999995000005e-06,
+  "primary_hashes": [
+    "e7b8505c08f05d600cd1a4bf78256d4db5b2e37f99f5635fe4feae0cea89cc9a"
+  ],
+  "python_versions": [
+    "3.12.3"
+  ],
+  "replications_expected": 1000000,
+  "replications_loaded": 1000000,
+  "replications_successful": 1000000,
+  "scipy_versions": [
+    "1.18.0"
+  ],
+  "statistic_quantile_95": 5.659409587540341,
+  "statistic_quantile_99": 8.626949864914366,
+  "status": "passed",
+  "unexpected_replications": 0,
+  "wilson_95": [
+    0.04781479429632296,
+    0.04865467657899791
+  ],
+  "workers_expected": 128
+}
